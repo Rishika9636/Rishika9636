@@ -37,6 +37,7 @@ Building practical expertise through professional certifications, hands-on data 
 - Advanced Excel with AI
 - Power BI
 - SQL
+- Python
 - Data Analysis and Visualisation
 - Dashboard Development
 - KPI Reporting
