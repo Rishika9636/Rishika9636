@@ -1,4 +1,5 @@
-# Rishika Singh
+![Rishika Singh - Portfolio](profile-banner.png)
+# Rishika Singh - Portfolio
 
 ### Doctor of Pharmacy | Clinical Trial Operations | Data Analytics
 
