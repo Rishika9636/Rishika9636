@@ -62,6 +62,12 @@ Building practical expertise through professional certifications, hands-on data 
 ## PROJECT PORTFOLIO
 
 ### 01. Clinical Trial Performance Dashboard
+## GITHUB STATISTICS
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rishika9636&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YRishika9636&layout=compact&theme=tokyonight)
+
 
 **Tool:** Advanced Excel with AI
 
