@@ -76,8 +76,6 @@ Developed a dashboard to analyse clinical trial operational data and monitor imp
 - Monitoring visit status and overdue visits
 - KPI reporting and data visualisation
 
-[View Project on GitHub](https://github.com/YOUR-USERNAME/clinical-trial-performance-dashboard)
-
 ### 02. More Projects Coming Soon
 
 Continuously developing practical projects in clinical research, healthcare data analytics, Power BI and SQL.
